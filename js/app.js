@@ -9,7 +9,7 @@ let URL_API;
 if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
     URL_API = "http://localhost/web/api/php/"; // tu XAMPP (aquí debe estar api.php)
 } else {
-    URL_API = "https://katanasv2.atwebpages.com/api3/";
+    URL_API = "https://katanasv2.atwebpages.com/api/";
 }
 const API = URL_API + "api.php";
 
